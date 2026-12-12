@@ -1,0 +1,1 @@
+[{"integer": [1, null, -4, 9], "flag": [true, false, null, true], "text": ["中文", null, "", "xyz"], "items": [[1, null], null, [], [9]], "object": [{"x": 1}, {"x": null}, null, {"x": 4}]}, {"integer": [1, null, -4, 9], "flag": [true, false, null, true], "text": ["中文", null, "", "xyz"], "items": [[1, null], null, [], [9]], "object": [{"x": 1}, {"x": null}, null, {"x": 4}]}]

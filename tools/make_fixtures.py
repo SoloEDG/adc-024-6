@@ -17,7 +17,7 @@ base=pa.record_batch([
     pa.array([[1,None],None,[],[9]],type=pa.list_(pa.int64())),
     pa.array([{'x':1},{'x':None},None,{'x':4}],type=pa.struct([('x',pa.int32())]))
 ],names=['integer','flag','text','items','object'])
-write('nested',[base,base]);write('lz4',[base,base],'lz4')
+write('nested',[base,base]);write('lz4',[base,base],'lz4');write('zstd',[base,base],'zstd')
 def dictionary(values):
     return pa.record_batch([pa.DictionaryArray.from_arrays(pa.array([0,1,None,0],type=pa.int32()),pa.array(values))],names=['label'])
 write('replacement',[dictionary(['old','blue']),dictionary(['new','green'])])
